@@ -1,0 +1,430 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#08111f;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.navbar {
+    background: #07101f;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;      /* Increase or decrease as needed */
+    height: 60px;
+    border-radius: 50%;   /* Makes the logo circular */
+    object-fit: cover;
+}
+
+.logo h1 {
+    color: #FFD700;
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo h1{
+    color:#FFD700;
+    font-size:32px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD700;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("verve.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay h1{
+    font-size:65px;
+    color:#FFD700;
+}
+
+.overlay p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#FFD700;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* Countdown */
+
+.countdown{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.countdown h2{
+    margin-bottom:40px;
+    color:#FFD700;
+}
+
+#timer{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+#timer div{
+    width:130px;
+    padding:25px;
+    background:#1e293b;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(255,215,0,.2);
+}
+
+#timer span{
+    font-size:45px;
+    color:#FFD700;
+    font-weight:bold;
+}
+
+/* About */
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* Cards */
+
+.highlights{
+    padding:80px 10%;
+}
+
+.highlights h2{
+    text-align:center;
+    margin-bottom:50px;
+    color:#FFD700;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,215,0,.4);
+}
+
+.card h3{
+    margin-bottom:20px;
+    color:#FFD700;
+}
+
+.card p{
+    margin-bottom:25px;
+}
+
+.card a{
+    color:#FFD700;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Updates */
+
+.updates{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.updates h2{
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.updates p{
+    margin-bottom:30px;
+}
+
+/* Footer */
+
+footer{
+    background:#08111f;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+
+.overlay h1{
+    font-size:40px;
+}
+
+.overlay p{
+    font-size:18px;
+}
+
+#timer{
+    gap:15px;
+}
+
+#timer div{
+    width:100px;
+}
+
+#timer span{
+    font-size:35px;
+}
+
+}
+/* Schedule Page */
+
+.schedule-hero{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.schedule-hero h1{
+    color:#FFD700;
+    font-size:40px;
+}
+
+.schedule-hero p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.schedule-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:50px 10%;
+}
+
+.schedule-card{
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.schedule-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,215,0,.4);
+}
+
+.schedule-card h2{
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.schedule-card p{
+    margin-bottom:25px;
+}
+
+.live-section{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.live-section h2{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+/* Generic Page Hero */
+.page-hero{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.page-hero h1{
+    color:#FFD700;
+    font-size:40px;
+}
+
+.page-hero p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Event Cards */
+.event-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:50px 10%;
+}
+
+.event-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.event-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,215,0,.4);
+}
+
+.event-card h2{
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.event-card p{
+    margin:8px 0;
+}
+
+/* Live Button Section */
+.live-btn{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.live-btn h2{
+    color:#FFD700;
+    margin-bottom:20px;
+}
+/* Live Updates Page */
+
+.live-container{
+    padding:50px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.live-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    position:relative;
+    transition:0.3s;
+}
+
+.live-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(255,215,0,.3);
+}
+
+.live-card h2{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.live-card span{
+    display:block;
+    margin-top:15px;
+    font-size:14px;
+    color:#aaa;
+}
+
+.live{
+    border:2px solid red;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 5px red;}
+    50%{box-shadow:0 0 20px red;}
+    100%{box-shadow:0 0 5px red;}
+}
